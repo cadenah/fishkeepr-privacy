@@ -39,15 +39,20 @@
       color: #333;
       font-size: 0.975rem;
     }
-    .date {
-      font-size: 0.85rem;
-      color: #86868b;
-      margin-top: 3rem;
-      padding-top: 1.5rem;
-      border-top: 1px solid #e5e5e5;
+    ul {
+      margin: 0 0 1rem 1.25rem;
+      color: #333;
+      font-size: 0.975rem;
     }
-    a { color: #0066cc; text-decoration: none; }
-    a:hover { text-decoration: underline; }
+    li { margin-bottom: 0.5rem; }
+    a { color: #0071e3; }
+    .date {
+      margin-top: 2.5rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid #e5e5e7;
+      color: #6e6e73;
+      font-size: 0.9rem;
+    }
   </style>
 </head>
 <body>
@@ -56,24 +61,50 @@
     <p class="app-name">fishkeepr</p>
 
     <h2>Overview</h2>
-    <p>fishkeepr does not collect, store, or transmit any personal data or usage information. Your privacy is important to us, and our app is designed to function without requiring any of your personal information.</p>
+    <p>fishkeepr does not require an account, and never asks for your name, email address, or any other information that identifies you. Your tanks, fish, and care tasks are stored on your device.</p>
+    <p>Two features do send data off your device: fishLens photo identification, and subscriptions. This policy explains exactly what each one sends, and why.</p>
 
-    <h2>Data Collection</h2>
-    <p>We do not collect any personal information, usage data, analytics, or diagnostics. The app does not use cookies, tracking pixels, or any other tracking technologies.</p>
+    <h2>Your Aquarium Data</h2>
+    <p>Everything you record in the app — your tanks, the fish in them, notes, and care tasks — is stored locally on your device. We do not receive it, and it is not transmitted to us or to anyone else. If you use iCloud backup, that data is included in your device backup, which is encrypted by Apple and accessible only to you.</p>
 
-    <h2>Third-Party Services</h2>
-    <p>This app does not integrate with or send data to any third-party analytics, advertising, or tracking services.</p>
+    <h2>fishLens Photo Identification</h2>
+    <p>When you scan a fish with fishLens, the photo is resized on your device and sent to our server, which forwards it to Anthropic's Claude API to identify the fish and return the result to you.</p>
+    <p>We do not store your photos. The photo is held in memory only for the moment it takes to process the scan, and is not written to any database or file storage. It is not used for advertising, and it is never sold or shared with anyone beyond what is described here.</p>
+    <p>Anthropic processes the photo as our service provider in order to return the identification. Their handling of API data is described in <a href="https://www.anthropic.com/legal/privacy">Anthropic's Privacy Policy</a>.</p>
+    <p>Please note that a photo may show more than the fish. Anything else in the frame — a room, a person, a reflection — is sent along with it. Scanning a cropped photo of just the fish is a good habit.</p>
+
+    <h2>Device Identifier</h2>
+    <p>The first time the app needs it, fishkeepr generates a random identifier for your installation. It is a random number. It is not your Apple ID, not your device's advertising identifier, and it is not derived from anything about you or your hardware — it cannot be traced back to you, and it is not shared with any other app. Deleting and reinstalling the app generates a new one.</p>
+    <p>We use it for two things:</p>
+    <ul>
+      <li><strong>Counting scans.</strong> The free tier includes a limited number of fishLens scans, and subscriptions include a daily limit. We keep a count of scans used against this identifier so the limits can be enforced.</li>
+      <li><strong>Checking your subscription.</strong> It tells our server whether this installation has an active subscription.</li>
+    </ul>
+
+    <h2>IP Address</h2>
+    <p>Like any internet service, our server receives your device's IP address when it makes a request. We use it to rate limit scans and prevent abuse of the service, and — for scans that arrive without a device identifier — to count scans against the free limit. We do not use it to build a profile of you or to track you across services. Our hosting provider, Cloudflare, processes it as described in <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare's Privacy Policy</a>.</p>
+
+    <h2>Subscriptions</h2>
+    <p>fishkeepr Fan subscriptions are sold through Apple's In-App Purchase system and managed with RevenueCat, which tells us whether an installation's subscription is active.</p>
+    <p>Your payment is handled entirely by Apple. We never see or receive your card details, billing address, or Apple ID. The only thing sent to RevenueCat is the random device identifier described above and the purchase information Apple provides. RevenueCat's handling of that data is described in <a href="https://www.revenuecat.com/privacy">RevenueCat's Privacy Policy</a>.</p>
+
+    <h2>What We Don't Do</h2>
+    <p>fishkeepr contains no analytics, no crash reporting, no advertising, and no third-party tracking of any kind. There are no cookies or tracking pixels. We do not sell or share your personal information, and we have no interest in doing so.</p>
 
     <h2>Children's Privacy</h2>
-    <p>Since we do not collect any data from anyone, our app is safe for users of all ages.</p>
+    <p>fishkeepr is not directed at children under 13, and we do not knowingly collect personal information from them. The app asks for no personal information from anyone. If you believe a child has sent us something through a fishLens photo that concerns you, contact us and we will address it.</p>
+
+    <h2>Your Choices</h2>
+    <p>If you never use fishLens and never subscribe, nothing leaves your device.</p>
+    <p>Deleting the app erases everything stored on your device, including your aquarium data and the device identifier. Our server keeps the scan count associated with that identifier, which is a bare number with nothing identifying you attached to it and is no longer connected to your installation once the identifier is gone. To ask about or delete anything associated with a device identifier, contact us at the address below. Because we hold no information that identifies you, we will need the identifier itself in order to find anything.</p>
 
     <h2>Changes to This Policy</h2>
-    <p>If we ever update this privacy policy, the changes will be posted on this page with a revised effective date.</p>
+    <p>If we update this privacy policy, the changes will be posted on this page with a revised effective date.</p>
 
     <h2>Contact</h2>
     <p>If you have any questions about this privacy policy, you can reach us at <a href="mailto:cadenahenderson@gmail.com">cadenahenderson@gmail.com</a>.</p>
 
-    <p class="date">Effective date: April 9, 2026</p>
+    <p class="date">Effective date: July 16, 2026</p>
   </div>
 </body>
 </html>
